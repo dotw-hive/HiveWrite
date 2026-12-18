@@ -44,16 +44,16 @@ Because Hive Keychain's content script does not inject into `file://` pages, you
 ```bash
 python -m http.server 8080
 ```
-Then open `http://localhost:8080/hivewrite.html` in your browser.
+Then open `http://localhost:8080/index.html` in your browser.
 
 **Option 2 — XAMPP / WAMP / MAMP**
 Copy `hivewrite.html` into your `htdocs` (or `www`) folder, start Apache, and open:
 ```
-http://localhost/hivewrite.html
+http://localhost/index.html
 ```
 
 **Option 3 — Any static file server**
-Place `hivewrite.html` on any web host or static hosting service (GitHub Pages, Netlify, Cloudflare Pages, etc.) and open the URL in your browser.
+Place `index.html` on any web host or static hosting service (GitHub Pages, Netlify, Cloudflare Pages, etc.) and open the URL in your browser.
 
 ---
 
